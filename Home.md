@@ -4,11 +4,13 @@ Welcome to the Distortion correction with blipped up and blipped down data wiki!
 
 ## **1. Introduction**
 The aim of this page is to demonstrate step-by-step how to use blipped up and blipped down image pairs to perform distortion correction of fMRI images.
-For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytopup_, will be employed. The example data was acquired from the MBSIREPI pulse sequence on a healthy female volunteer.
 
+For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytopup_, will be employed. 
 ***
 
 ## **2. Acquisition**
+MBSIREPI pulse sequence was employed, for demonstration purposes, to acquire the required data with two phase encode directions (i.e. blipped up and down) on a healthy female volunteer. The figure depicts the timing diagram of the pulse sequence:
+
 
 ***
 
