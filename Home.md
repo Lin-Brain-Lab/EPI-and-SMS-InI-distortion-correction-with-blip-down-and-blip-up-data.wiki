@@ -6,3 +6,6 @@ Welcome to the Distortion correction with blipped up and blipped down data wiki!
 The aim of this page is to outline step-by-step how to use blipped up and blipped down image pairs to perform distortion correction and registration of fMRI images.
 
 For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytopup_, will be employed. 
+
+## **4.References**
+https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
