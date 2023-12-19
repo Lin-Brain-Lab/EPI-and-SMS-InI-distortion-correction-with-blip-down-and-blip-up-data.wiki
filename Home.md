@@ -9,14 +9,14 @@ For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytop
 ***
 
 ## **2. Acquisition**
-## **3. Distortion correction**
-### **3.1. Field map**
+## **3. Required information**
+## **4. Distortion correction**
+### **4.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped up and down data, run the following command:
 
     topup --imain=merged data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
 
-_acqparams.txt_ is a text file containing some key acquisition parameters.
 
-## **4. References**
+## **5. References**
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
