@@ -5,14 +5,14 @@ Welcome to the Distortion correction with blipped up and blipped down data wiki!
 ## **1. Introduction**
 The aim of this page is to demonstrate step-by-step how to use blipped up and blipped down image pairs to perform distortion correction of fMRI images.
 
-For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytopup_, will be employed. 
+For this purpose, available FSL tools, including _topup_, and _applytopup_, will be employed. 
 ***
 
 ## **2. Data preparation**
 The following data is required to be able to perform the distortion correction process successfully:
 
-1. A single volume with the blipped down PE direction: _mb_run_1_acc.nii.gz_
-1. A single volume with the blipped up PE direction: _mb_run_2_acc.nii.gz_
+1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii.gz_
+1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii.gz_
 1. A text file containing some key acquisition parameters: _acqparams.txt_
 ***
 
