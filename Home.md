@@ -9,13 +9,22 @@ For this purpose, available FSL tools, such as _fsleyes_, _topup_, and _applytop
 ***
 
 ## **2. Acquisition**
+
+***
+
 ## **3. Required information**
+The following data is required to be able to perform the distortion correction process successfully:
+
+***
+
 ## **4. Distortion correction**
 ### **4.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped up and down data, run the following command:
 
     topup --imain=merged data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
 
+
+***
 
 ## **5. References**
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
