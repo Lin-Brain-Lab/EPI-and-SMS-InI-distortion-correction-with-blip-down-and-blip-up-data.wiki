@@ -14,7 +14,7 @@ The following data is required to perform the distortion correction process succ
 
 1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii_
 1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii_
-1. A text file containing some key acquisition parameters: _acqparams.txt_:
+1. A text file containing some key acquisition parameters: _acqparams.txt_
 
 The values in the _acqparams.txt_ file are in the form of:
 
