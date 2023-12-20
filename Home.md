@@ -9,7 +9,7 @@ The required data, for the purpose of this page, were acquired using the MBSIREP
 
 ***
 
-## **2. required data**
+## **2. Required data**
 The following data is required to perform the distortion correction process successfully:
 
 1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii_
