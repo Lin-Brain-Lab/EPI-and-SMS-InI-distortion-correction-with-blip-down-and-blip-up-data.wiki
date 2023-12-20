@@ -1,6 +1,6 @@
 Welcome to the Distortion correction with blipped up and blipped down data wiki!
 
-# **EPI distortion correction through blipped up and down data**
+# **EPI distortion correction using the blipped up and down data**
 
 ## **1. Introduction**
 The aim of this page is to demonstrate how to use blipped up and blipped down image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
