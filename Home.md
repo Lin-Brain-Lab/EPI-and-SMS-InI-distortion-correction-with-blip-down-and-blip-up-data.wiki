@@ -1,9 +1,9 @@
-Welcome to the Distortion correction with blipped up and blipped down data wiki!
+Welcome to the Distortion correction with blipped down and blipped up data wiki!
 
-# **EPI distortion correction using the blipped up and down data**
+# **EPI distortion correction using the blipped down and up data**
 
 ## **1. Introduction**
-The aim of this page is to demonstrate how to use blipped up and blipped down image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
+The aim of this page is to demonstrate how to use blipped down and blipped up image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
 
 The required data, for the purpose of this page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence.
 
@@ -19,9 +19,9 @@ The following data is required to perform the distortion correction process succ
 The values in the _acqparams.txt_ file are in the form of:
 
     0 -1 0 0.0665
-    0 1  0 0.0665
+    0 +1  0 0.0665
 
-Where, the first three columns specifies the direction of the phase encoding. The non-zero number in the second column means that is is along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction and a +1 meaning that it was traversed in the Posterior to Anterior direction. The final column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). The first row corresponds to _mb_run_1_acc.nii_ and the second row corresponds to _mb_run_2_acc.nii_.
+Where, the first three columns specifies the direction of the phase encoding. The non-zero number in the second column means that PE was done along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction (i.e. blipped down) and a +1 meaning that PE was traversed in the Posterior to Anterior direction (i.e. blipped up). The final column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). The first row corresponds to _mb_run_1_acc.nii_ and the second row corresponds to _mb_run_2_acc.nii_.
 
 
 To prepare the data: 
@@ -32,14 +32,14 @@ To prepare the data:
     cp /PATH/mb_run_2_acc.nii ./mb_run_2_acc.nii
     cp /PATH/acqparams.txt ./acqparams.txt
 
-**Step 2:** Merge the blipped up and down images together into a single 4D image, using:
+**Step 2:** Merge the blipped down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
 
     fslmerge -t mb_run_acc.nii.gz mb_run_1_acc.nii mb_run_2_acc.nii
 ***
 
 ## **3. Distortion correction**
 ### **3.1. Field map**
-To extract the B<sub>0</sub> field map from the blipped up and down data, run the following command:
+To extract the B<sub>0</sub> field map from the blipped down and up data, run the following command:
 
     topup --imain= mb_run_acc data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
 
