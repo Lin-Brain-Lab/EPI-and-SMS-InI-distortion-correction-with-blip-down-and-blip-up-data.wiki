@@ -33,7 +33,7 @@ To prepare the data:
 ### **3.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped up and down data, run the following command:
 
-    topup --imain=merged data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
+    topup --imain= mb_run_acc data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
 
 
 ***
