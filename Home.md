@@ -14,7 +14,14 @@ The following data is required to perform the distortion correction process succ
 
 1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii_
 1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii_
-1. A text file containing some key acquisition parameters: _acqparams.txt_
+1. A text file containing some key acquisition parameters: _acqparams.txt_:
+
+The values in the _acqparams.txt_ file are in the form of:
+
+    0 -1 0 0.0665
+    0 1  0 0.0665
+
+Where, the first three columns specifies the direction of the phase encoding. The non-zero number in the second column means that is is along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction and a +1 meaning that it was traversed in the Posterior to Anterior direction. The final column specifies the "total readout time", in seconds. The first row corresponds to _mb_run_1_acc.nii_ and the second row corresponds to _mb_run_2_acc.nii_.
 
 To prepare the data: 
 
