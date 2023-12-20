@@ -16,7 +16,11 @@ The following data is required to be able to perform the distortion correction p
 1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii_
 1. A text file containing some key acquisition parameters: _acqparams.txt_
 
-We first need first to merge the blipped up and down images together into a single 4D image. This can be done with the following command:
+To prepare the data: 
+
+**Step 1:** Copy blipped up and blipped down image data to the _fsl_ directory.
+
+**Step 2:** Merge the blipped up and blipped down images together into a single 4D image, using the following command:
 
     fslmerge -t mb_run_acc.nii mb_run_1_acc.nii mb_run_2_acc.nii
 ***
