@@ -9,7 +9,7 @@ The required data, for the purpose of this page, were acquired using the MBSIREP
 
 ***
 
-## **2. Data preparation**
+## **2. required data**
 The following data is required to perform the distortion correction process successfully:
 
 1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii_
@@ -18,12 +18,15 @@ The following data is required to perform the distortion correction process succ
 
 The values in the _acqparams.txt_ file are in the form of:
 
-    0 -1 0 0.0665
-    0 +1  0 0.0665
+`0 -1  0 0.0665`
+
+`0 +1  0 0.0665`
 
 Where, the first three columns specifies the direction of the phase encoding. The non-zero number in the second column means that PE was done along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction (i.e. blipped down) and a +1 meaning that PE was traversed in the Posterior to Anterior direction (i.e. blipped up). The final column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). The first row corresponds to _mb_run_1_acc.nii_ and the second row corresponds to _mb_run_2_acc.nii_.
 
+***
 
+## **3. Data preparation**
 To prepare the data: 
 
 **Step 1:** Copy all the data to the FSL directory, using the following command from the FSL directory:
@@ -37,8 +40,8 @@ To prepare the data:
     fslmerge -t mb_run_acc.nii.gz mb_run_1_acc.nii mb_run_2_acc.nii
 ***
 
-## **3. Distortion correction**
-### **3.1. Field map**
+## **4. Distortion correction**
+### **4.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped down and up data, run the following command:
 
     topup --imain= mb_run_acc data --datain=acqparams.txt --config=b02b0.cnf --out=fieldmap
@@ -46,7 +49,7 @@ To extract the B<sub>0</sub> field map from the blipped down and up data, run th
 
 ***
 
-## **4. References**
+## **5. References**
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 1. https://pubmed.ncbi.nlm.nih.gov/29208906/
