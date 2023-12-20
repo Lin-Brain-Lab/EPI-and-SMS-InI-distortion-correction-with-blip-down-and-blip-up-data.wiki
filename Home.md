@@ -12,8 +12,8 @@ The required data, for the purpose of this page, were acquired using the MBSIREP
 ## **2. Data preparation**
 The following data is required to be able to perform the distortion correction process successfully:
 
-1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii.gz_
-1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii.gz_
+1. Image data acquired with the blipped down PE: _mb_run_1_acc.nii_
+1. Image data acquired with the blipped up PE: _mb_run_2_acc.nii_
 1. A text file containing some key acquisition parameters: _acqparams.txt_
 
 ***
