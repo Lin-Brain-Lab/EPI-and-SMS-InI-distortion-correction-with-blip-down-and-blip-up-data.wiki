@@ -18,7 +18,7 @@ The following data is required to perform the distortion correction process succ
 
 To prepare the data: 
 
-**Step 1:** Copy blipped up and down image data to the fsl directory, using the following command, from the fsl directory:
+**Step 1:** Copy blipped up and down image data to the FSL directory, using the following command, from the FSL directory:
 
     cp /source_directory/mb_run_1_acc.nii ./mb_run_1_acc.nii
 
