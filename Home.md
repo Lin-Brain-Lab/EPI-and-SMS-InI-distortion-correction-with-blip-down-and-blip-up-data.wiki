@@ -18,11 +18,13 @@ The following data is required to perform the distortion correction process succ
 
 To prepare the data: 
 
-**Step 1:** Copy blipped up and blipped down image data to the _fsl_ directory.
+**Step 1:** Copy blipped up and down image data to the fsl directory, using the following command, from the fsl directory:
 
-**Step 2:** Merge the blipped up and blipped down images together into a single 4D image, using the following command:
+    cp /source_directory/mb_run_1_acc.nii ./mb_run_1_acc.nii
 
-    fslmerge -t mb_run_acc.nii mb_run_1_acc.nii mb_run_2_acc.nii
+**Step 2:** Merge the blipped up and down images together into a single 4D image, using the following command:
+
+    fslmerge -t mb_run_acc.nii.gz mb_run_1_acc.nii mb_run_2_acc.nii
 ***
 
 ## **3. Distortion correction**
