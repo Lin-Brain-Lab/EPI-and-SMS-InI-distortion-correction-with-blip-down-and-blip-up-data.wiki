@@ -44,7 +44,7 @@ To prepare the data:
 ### **4.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped down and up data, run the following command:
 
-    topup --imain= mb_run_acc.nii.gz --datain=acqparams.txt --config=down2up.cnf --out=topup_down_up
+    topup --imain= mb_run_acc.nii.gz --datain=acqparams.txt --out=topup_down_up
 
 
 ***
