@@ -36,6 +36,8 @@ To prepare the data:
 **Step 2:** Merge the blipped down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
 
     fslmerge -t blip_down_up.nii.gz blip_down.nii blip_up.nii
+
+This will generate a file named blip_down_up.nii.gz where both input images have been merged into a single 4D image.
 ***
 
 ## **4. Distortion correction**
