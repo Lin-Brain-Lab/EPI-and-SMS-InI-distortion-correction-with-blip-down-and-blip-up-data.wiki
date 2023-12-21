@@ -29,8 +29,8 @@ To prepare the data:
 
 **Step 1:** Copy all the data to the FSL directory, using the following command from the FSL directory:
 
-    cp /PATH/mb_run_1_acc.nii ./blip_down.nii
-    cp /PATH/mb_run_2_acc.nii ./blip_up.nii
+    cp /PATH/blip_down.nii ./blip_down.nii
+    cp /PATH/blip_up.nii ./blip_up.nii
     cp /PATH/acqparams.txt ./acqparams.txt
 
 **Step 2:** Merge the blipped down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
