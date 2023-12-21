@@ -51,7 +51,7 @@ An example configuration file can also be found here:
     # If set to 1 the images are individually scaled to a common mean intensity
     --scale=1
 
-For a more detailed description of the configuration and acquisition parameters files, please refer to reference 1.
+For a more detailed description of the configuration and acquisition parameters files, please refer to.
 ***
 
 ## **3. Data preparation**
