@@ -63,7 +63,7 @@ To prepare the data:
     cp /PATH/blip_up.nii   ./blip_up.nii
     cp /PATH/acqparams.txt ./acqparams.txt
 
-**Step 2:** Merge the blipped down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
+**Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
 
     fslmerge -t blip_down_up.nii.gz blip_down.nii blip_up.nii
 
