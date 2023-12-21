@@ -51,6 +51,7 @@ To use the field output by _topup _to resample the image and correct the distort
 
     applytopup --imain=mb_run_1_acc,mb_run_2_acc --topup=topup_down_up --datain=acqparams.txt --inindex=1,2 --out=corrected_mb_run
 
+This will generate a file named corrected_mb_run.nii.gz where both input images have been combined into a single distortion-corrected image.
 
 ***
 
