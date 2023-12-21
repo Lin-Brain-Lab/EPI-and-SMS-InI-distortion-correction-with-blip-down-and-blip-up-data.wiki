@@ -63,6 +63,5 @@ This will generate a file named corrected.nii.gz where both input images have be
 
 ## **6. References**
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide
-1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
 1. https://pubmed.ncbi.nlm.nih.gov/29208906/
