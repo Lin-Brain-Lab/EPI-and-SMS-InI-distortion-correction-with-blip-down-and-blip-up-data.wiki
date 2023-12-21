@@ -12,17 +12,17 @@ The following data is required to perform the distortion correction process succ
 
 1. Image data acquired with the blipped down PE: _blip_down.nii_
 1. Image data acquired with the blipped up PE: _blip_up.nii_
-1. **Configuration file** A text file containing some or all of the parameters that can be specified for _topup_ . The name of the file should be passed as argument to the --config parameter. It should be an ascii-file with one row for each parameter, and where comments (ignored by topup) are preceded by a # : _my_config.txt_
-1. **Acquisition parameters file** A text file containing some key acquisition parameters: _acqparams.txt_
+1. **Configuration file** A text file containing some or all of the parameters that can be specified for _topup_ . The name of the file should be passed as argument to the --config parameter. It should be an ascii-file with one row for each parameter, and where comments (ignored by topup) are preceded by a #.
+1. **Acquisition parameters file** A text file containing some key acquisition parameters. The name of the file should be passed as argument to the --datain parameter.
 
-The values in the _acqparams.txt_ file are in the form of:
+The values in the acquisition parameters file are in the form of:
 
     0 -1  0 0.041
     0 +1  0 0.041
 
 Where, the first three columns specify the direction of the phase encoding. The non-zero number in the second column means that PE was done along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction (i.e. blip down) and a +1 meaning that PE was traversed in the Posterior to Anterior direction (i.e. blip up). The fourth column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). For example, for a 42*42 matrix size collected with a 1ms echo spacing, you should put 0.041 in the fourth column, regardless of whether or not any partial Fourier was employed. The first row corresponds to _blip_down.nii_ and the second row corresponds to _blip_up.nii_.
 
-An example configuration file can be found here:
+An example configuration file can also be found here:
 
     # Resolution (knot-spacing) of warps in mm
     --warpres=20,16,14,12,10,6,4,4,4
@@ -59,9 +59,8 @@ To prepare the data:
 
 **Step 1:** Copy all the data to the FSL directory, using the following command from the FSL directory:
 
-    cp /PATH/blip_down.nii ./blip_down.nii
-    cp /PATH/blip_up.nii   ./blip_up.nii
-    cp /PATH/acqparams.txt ./acqparams.txt
+    cp /PATH/data_name ./data_name
+
 
 **Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
 
