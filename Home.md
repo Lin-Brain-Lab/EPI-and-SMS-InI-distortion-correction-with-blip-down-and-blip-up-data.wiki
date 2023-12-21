@@ -12,6 +12,7 @@ The following data is required to perform the distortion correction process succ
 
 1. Image data acquired with the blipped down PE: _blip_down.nii_
 1. Image data acquired with the blipped up PE: _blip_up.nii_
+1. A configuration file (please refer to reference 1, for  a detailed description
 1. A text file containing some key acquisition parameters: _acqparams.txt_
 
 The values in the _acqparams.txt_ file are in the form of:
@@ -30,7 +31,7 @@ To prepare the data:
 **Step 1:** Copy all the data to the FSL directory, using the following command from the FSL directory:
 
     cp /PATH/blip_down.nii ./blip_down.nii
-    cp /PATH/blip_up.nii ./blip_up.nii
+    cp /PATH/blip_up.nii   ./blip_up.nii
     cp /PATH/acqparams.txt ./acqparams.txt
 
 **Step 2:** Merge the blipped down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
