@@ -54,8 +54,9 @@ To use the field output by _topup _to resample the image and correct the distort
 This will generate a file named corrected_mb_run.nii.gz where both input images have been combined into a single distortion-corrected image.
 
 ***
+## **5. In vivo example**
 
-## **5. References**
+## **6. References**
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 1. https://pubmed.ncbi.nlm.nih.gov/29208906/
