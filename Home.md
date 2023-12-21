@@ -44,7 +44,7 @@ To prepare the data:
 ### **4.1. Field map**
 To extract the B<sub>0</sub> field map from the blipped down and up data, in the FSL directory, run the following command:
 
-    topup --imain= blip_down_up.nii.gz --datain=acqparams.txt --out=topup_down_up
+    topup --imain= blip_down_up.nii.gz --datain=acqparams.txt --config=b02b0.cnf --out=topup_down_up
 
 ### **4.2 Resampling the image**
 To use the field output by _topup _to resample the image and correct the distortion, we use _applytopup _. In the FSl directory, run the following command line:
