@@ -5,8 +5,6 @@ Welcome to the Distortion correction with blipped down and blipped up data wiki!
 ## **1. Introduction**
 The aim of this page is to demonstrate how to use blipped down and blipped up image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
 
-The required data, for the purpose of this page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence.
-
 ***
 
 ## **2. Required data**
