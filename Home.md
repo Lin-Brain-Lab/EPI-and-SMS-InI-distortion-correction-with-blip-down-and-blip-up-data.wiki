@@ -17,11 +17,11 @@ The following data is required to perform the distortion correction process succ
 
 The values in the _acqparams.txt_ file are in the form of:
 
-`0 -1  0 0.0665`
+`0 -1  0 0.041`
 
-`0 +1  0 0.0665`
+`0 +1  0 0.041`
 
-Where, the first three columns specify the direction of the phase encoding. The non-zero number in the second column means that PE was done along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction (i.e. blip down) and a +1 meaning that PE was traversed in the Posterior to Anterior direction (i.e. blip up). The fourth column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). The first row corresponds to _blip_down.nii_ and the second row corresponds to _blip_up.nii_.
+Where, the first three columns specify the direction of the phase encoding. The non-zero number in the second column means that PE was done along the y-direction, with a -1 meaning that k-space was traversed in the Anterior to Posterior direction (i.e. blip down) and a +1 meaning that PE was traversed in the Posterior to Anterior direction (i.e. blip up). The fourth column specifies the total readout time in seconds (i.e. the amount of time between the centre of the first and last echoes in k-space). For example, for a 42*42 matrix size collected with a 1ms echo spacing, you should put 0.041 in the fourth column regardless of the whether or not any partial Fourier was employed. The first row corresponds to _blip_down.nii_ and the second row corresponds to _blip_up.nii_.
 
 Note: Example configuration and acquisition parameters files can be download here:
 
