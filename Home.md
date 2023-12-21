@@ -49,7 +49,7 @@ To extract the B<sub>0</sub> field map from the blipped down and up data, in the
 ### **4.2 Resampling the image**
 To use the field output by _topup _to resample the image and correct the distortion, we use _applytopup _. In the FSl directory, run the following command line:
 
-applytopup --imain=mb_run_1_acc,mb_run_2_acc --topup=topup_
+    applytopup --imain=mb_run_1_acc,mb_run_2_acc --topup=topup_down_up --datain=acqparams.txt --inindex=1,2 --out=corrected_mb_run
 
 
 ***
