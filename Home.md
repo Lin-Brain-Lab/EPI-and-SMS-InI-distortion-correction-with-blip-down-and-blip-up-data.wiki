@@ -105,6 +105,7 @@ https://github.com/Lin-Brain-Lab/B0-field-mapping-for-Siemens-3T-Prisma-scanner/
 
 ## **6. References**
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide
+1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/ApplyTopupUsersGuide
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
 1. https://pubmed.ncbi.nlm.nih.gov/29208906/
 1. https://support.brainvoyager.com/brainvoyager/functional-analysis-preparation/29-pre-processing/78-epi-distortion-correction-echo-spacing-and-bandwidth#:~:text=Echo%20spacing%20is%20related%20to,%3A%20ES%20%3D%201%2FBW.&text=Siemens%3A%20the%20echo%20spacing%20in,on%20the%20scan%20protocol%20PDF.
