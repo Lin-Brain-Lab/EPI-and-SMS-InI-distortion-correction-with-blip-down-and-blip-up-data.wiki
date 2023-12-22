@@ -12,8 +12,8 @@ The following data is required to perform the distortion correction process succ
 
 1. Image data acquired with the blipped down PE: _blip_down.nii_
 1. Image data acquired with the blipped up PE: _blip_up.nii_
-1. **Configuration file** A text file containing some or all of the parameters that can be specified for _topup_ . The name of the file should be passed as argument to the --config parameter. It should be an ascii-file with one row for each parameter, and where comments (ignored by topup) are preceded by a #.
-1. **Acquisition parameters file** A text file containing some key acquisition parameters. The name of the file should be passed as argument to the --datain parameter.
+1. **Configuration file:** A text file containing some or all of the parameters that can be specified for _topup_ . The name of the file should be passed as argument to the --config parameter. It should be an ascii-file with one row for each parameter, and where comments (ignored by topup) are preceded by a #.
+1. **Acquisition parameters file:** A text file containing some key acquisition parameters. The name of the file should be passed as argument to the --datain parameter.
 
 The values in the acquisition parameters file are in the form of:
 
