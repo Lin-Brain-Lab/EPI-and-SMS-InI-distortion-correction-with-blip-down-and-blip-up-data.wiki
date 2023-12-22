@@ -89,6 +89,7 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 ***
 ## **5. In vivo example**
 The required data with blip down and blip up PE directions, for the purpose of this wiki page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>.
+
 Sample in vivo axial brain slices from a healthy female volunteer are presented. From left to right, blip down, blip up, and distortion corrected:
 
 <img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-up-and-blip-down-data/assets/152513951/0d192e33-c39c-450d-8b89-e15f5d8aa0b8">
