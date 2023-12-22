@@ -59,7 +59,7 @@ To prepare the data:
 
 **Step 1:** Copy all the required data, as listed in 2, to the FSL directory, using the following command from the FSL directory:
 
-    cp /PATH/file_name ./file_name
+    cp /Source_PATH/file_name ./file_name
 
 
 **Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as in the _acqparams.txt_ file), using:
