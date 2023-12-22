@@ -96,9 +96,6 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 <img width="503" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/29077f2e-fa28-4c17-a017-e8809d042e6a">
 
-Please note that the FSL Bet could be employed to brain extract the blip down and blip up image data before distortion correction to mask out the background noise. For information about how to use the FSL Bet, please refer to:
-https://github.com/Lin-Brain-Lab/B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki
-
 ***
 
 
