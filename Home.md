@@ -59,12 +59,12 @@ For a more detailed description of the configuration and acquisition parameters 
 ## **3. Data preparation**
 To prepare the data: 
 
-**Step 1:** Copy all the required data, as listed in 2, to the FSL directory, using the following command from the FSL directory:
+**Step 1:** Copy all the required data, as listed in 2, to the FSL directory, from the FSL directory:
 
     cp /Source_PATH/file_name ./file_name
 
 
-**Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as the rows in the acquisition parameters file), using:
+**Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as the rows in the acquisition parameters file):
 
     fslmerge -t blip_down_up.nii.gz blip_down.nii blip_up.nii
 
