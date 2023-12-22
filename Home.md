@@ -88,6 +88,8 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 
 ***
 ## **5. In vivo example**
+<img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-up-and-blip-down-data/assets/152513951/0d192e33-c39c-450d-8b89-e15f5d8aa0b8">
+
 
 ## **6. References**
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide
