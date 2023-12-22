@@ -1,4 +1,4 @@
-Welcome to the Distortion correction with blip down and blip up data wiki!
+Welcome to the EPI distortion correction with blip down and blip up data wiki!
 
 # **EPI distortion correction using the blip down and up data**
 
