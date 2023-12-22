@@ -94,7 +94,7 @@ The required data with blip down and blip up PE directions, for the purpose of t
 
 Sample in vivo axial brain slices from a healthy female volunteer are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
-<img width="543" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-up-and-blip-down-data/assets/152513951/8d6cf740-6c9d-468e-8e58-c37d517af239">
+<img width="546" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/bb6f50d5-c8dc-46e1-bd5d-29d5c4360849">
 
 
 
