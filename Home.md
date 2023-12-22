@@ -90,7 +90,7 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 
 ***
 ## **5. In vivo example**
-The required data with blip down and blip up PE directions, for the purpose of this wiki page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>.
+The required data with blip down and blip up phase encoding directions, for the purpose of this wiki page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV 210 * 210 mm<sup>2</sup>, and matrix size 42 * 42.
 
 Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
