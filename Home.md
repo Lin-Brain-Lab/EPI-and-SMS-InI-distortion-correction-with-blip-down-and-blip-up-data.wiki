@@ -90,11 +90,11 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 ## **5. In vivo example**
 The required data with blip down and blip up PE directions, for the purpose of this wiki page, were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>.
 
-Sample in vivo axial brain slices from a healthy female volunteer are presented. From left to right, blip down, blip up, and distortion corrected:
+Sample in vivo axial brain slices from a healthy female volunteer are presented for demonstration. From left to right, blip down, blip up, and distortion corrected:
 
 <img width="1195" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-up-and-blip-down-data/assets/152513951/3f984f7b-009e-49cd-a2d4-910ef02bef29">
 
-Please note that one can use the FSL Bet to brain extract the blip down and blip up image data before distortion correction to mask out the background noise. For information about how to use the FSL Bet you can read this wiki page:
+Please note that the FSL Bet could be employed to brain extract the blip down and blip up image data before distortion correction to mask out the background noise. For information about how to use the FSL Bet, please refer to:
 https://github.com/Lin-Brain-Lab/B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki
 
 ***
