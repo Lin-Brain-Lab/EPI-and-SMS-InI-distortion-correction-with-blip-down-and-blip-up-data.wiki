@@ -94,8 +94,7 @@ The required data with blip down and blip up PE directions, for the purpose of t
 
 Sample in vivo axial brain slices from a healthy female volunteer are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
-<img width="546" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/bb6f50d5-c8dc-46e1-bd5d-29d5c4360849">
-
+<img width="507" alt="image" src="https://github.com/Lin-Brain-Lab/Distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/6f53f1a2-3b28-49a1-9cd1-abf5aaee1ae9">
 
 
 Please note that the FSL Bet could be employed to brain extract the blip down and blip up image data before distortion correction to mask out the background noise. For information about how to use the FSL Bet, please refer to:
