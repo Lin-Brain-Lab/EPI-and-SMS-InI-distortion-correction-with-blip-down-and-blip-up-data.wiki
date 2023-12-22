@@ -66,7 +66,7 @@ To prepare the data:
 
     fslmerge -t blip_down_up.nii.gz blip_down.nii blip_up.nii
 
-This will generate a file named blip_down_up.nii.gz where both input images have been merged into a single 4D image.
+This will generate a file named _blip_down_up.nii.gz_ where both input images have been merged into a single 4D image.
 ***
 
 ## **4. Distortion correction**
