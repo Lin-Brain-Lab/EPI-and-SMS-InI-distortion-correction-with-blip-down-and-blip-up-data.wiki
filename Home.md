@@ -66,7 +66,7 @@ To prepare the data:
 
 **Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as the rows in the acquisition parameters file). To do so, in the FSL directory, run:
 
-    fslmerge -t blip_down_up.nii.gz blip_down.nii blip_up.nii
+    fslmerge -t blip_down_up.nii.gz blip_down.nii.gz blip_up.nii.gz
 
 This will generate a file named _blip_down_up.nii.gz_ where both input images have been merged into a single 4D image.
 ***
