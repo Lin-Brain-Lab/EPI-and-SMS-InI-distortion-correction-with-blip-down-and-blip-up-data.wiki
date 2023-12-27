@@ -90,7 +90,7 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 
 ***
 ## **5. In vivo example**
-The required data were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 42 * 42, and rBW = 3970 Hz/Px. The configuration and acquisition parameters files employed were the same as those shown in 2.1 and 2.2.
+The required data were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 42 * 42, and rBW = 3970 Hz/Px. The configuration and acquisition parameters files employed were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
 
 Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma, as well as, the corresponding distortion corrected slices are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
@@ -98,8 +98,15 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 ***
 
+## **6. Input data**
+[blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780453/blip_down.nii.gz)
+[blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780455/blip_up.nii.gz)
 
-## **6. References**
+
+
+***
+
+## **7. References**
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/ApplyTopupUsersGuide
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
