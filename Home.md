@@ -100,6 +100,7 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 ## **6. Input data**
 [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780453/blip_down.nii.gz)
+
 [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780455/blip_up.nii.gz)
 
 
