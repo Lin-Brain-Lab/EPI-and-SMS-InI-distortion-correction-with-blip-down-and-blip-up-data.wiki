@@ -108,4 +108,5 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/ApplyTopupUsersGuide
 1. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox20/IntroBox20.html
+1. https://carpentries-incubator.github.io/SDC-BIDS-dMRI/preprocessing/index.html
 1. https://pubmed.ncbi.nlm.nih.gov/29208906/
