@@ -93,9 +93,7 @@ The required data were acquired using the EPI pulse sequence with the spatial re
 
 Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma, as well as, the corresponding distortion corrected slices are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
-![image](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/91ea575d-ece5-4817-aa85-822a8b10e3ef)
-
-
+<img width="1424" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/89eb7e96-272c-4577-980b-c5ee1054e88f">
 
 ***
 
