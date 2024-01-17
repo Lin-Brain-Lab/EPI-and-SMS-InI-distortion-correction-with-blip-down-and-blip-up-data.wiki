@@ -52,7 +52,8 @@ An example configuration file can also be found here:
     # If set to 1 the images are individually scaled to a common mean intensity
     --scale=0
 
-For a more detailed description of the configuration and acquisition parameters files, please refer to: [https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide).
+For a more detailed description of the configuration and acquisition parameters files, please check out 
+[here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide).
 ***
 
 ## **3. Data preparation**
