@@ -53,7 +53,7 @@ An example configuration file can also be found here:
     --scale=0
 
 For a more detailed description of the configuration and acquisition parameters files, please check out 
-[here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide).
+[here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup/TopupUsersGuide).
 ***
 
 ## **3. Data preparation**
