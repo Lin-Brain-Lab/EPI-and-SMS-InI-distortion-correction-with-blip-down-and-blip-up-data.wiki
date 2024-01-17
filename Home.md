@@ -89,18 +89,20 @@ This will generate a file named _corrected.nii.gz_ where both input images have 
 
 ***
 ## **5. In vivo example**
-The required data were acquired using the MBSIREPI (i.e. SMS_lnl) pulse sequence with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 42 * 42, and rBW = 3970 Hz/Px. The employed configuration and acquisition parameters files were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
+The required data were acquired using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. The employed configuration and acquisition parameters files were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
 
 Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma, as well as, the corresponding distortion corrected slices are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
-<img width="503" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/29077f2e-fa28-4c17-a017-e8809d042e6a">
+![image](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/91ea575d-ece5-4817-aa85-822a8b10e3ef)
+
+
 
 ***
 
 ## **6. Input data**
-[blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780453/blip_down.nii.gz)
 
-[blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13780455/blip_up.nii.gz)
+[blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957956/blip_down.nii.gz)
+[blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957958/blip_up.nii.gz)
 
 ***
 
