@@ -61,7 +61,7 @@ To prepare the data:
 
 **Step 1:** Copy all the required data, as listed in section 2, to the FSL directory.To do so, in the FSL directory, run:
 
-    cp /Source_PATH/file_name ./file_name
+    cp PATH/file_name .
 
 
 **Step 2:** Merge the blip down and up images together into a single 4D image (in the same order as the rows in the acquisition parameters file). To do so, in the FSL directory, run:
