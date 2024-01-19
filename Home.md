@@ -59,7 +59,7 @@ For a more detailed description of the configuration and acquisition parameters 
 ## **3. Data preparation**
 To prepare the data: 
 
-**Step 1:** Copy all the required data, as listed in section 2, to the FSL directory.To do so, in the FSL directory, run:
+**Step 1:** Copy all the required data, as listed in section 2, to the FSL directory. To do so, in the FSL directory, run:
 
     cp PATH/file_name .
 
