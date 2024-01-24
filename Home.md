@@ -92,7 +92,7 @@ NOTE: The typical use of topup is to use a pair, or a smallish number of pairs t
 
 ***
 ## **5. In vivo example**
-The required data were acquired using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. The employed configuration and acquisition parameters files were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
+The required data were acquired using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms with both blip down and blip up phase encoding directions. The employed configuration and acquisition parameters files were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
 
 Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma, as well as, the corresponding distortion corrected slices are presented for demonstration. From top to bottom, blip down, blip up, and distortion corrected:
 
