@@ -109,6 +109,9 @@ EPI: [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correcti
 
 EPI: [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957958/blip_up.nii.gz)
 
+SMS-InI: [blip_down.nii.gz]()
+
+SMS-InI: [blip_up.nii.gz]()
 ***
 
 ## **7. References**
