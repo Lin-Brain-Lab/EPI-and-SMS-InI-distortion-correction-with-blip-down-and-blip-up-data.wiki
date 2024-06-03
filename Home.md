@@ -103,6 +103,7 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 
 <img width="1053" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-and-SMS-InI-distortion-correction-with-blip-down-and-blip-up-data/assets/152513951/0ac5db64-eca2-4e4b-8aad-1e025226fabe">
+
 **SMS-InI:** From left to right, blip down, blip up, and distortion corrected
 
 ***
@@ -111,9 +112,7 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 EPI: [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957956/blip_down.nii.gz) and [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957958/blip_up.nii.gz)
 
-
 SMS-InI: [blip_down.nii.gz](https://github.com/user-attachments/files/15535750/blip_down.nii.gz) and [blip_up.nii.gz](https://github.com/user-attachments/files/15535759/blip_up.nii.gz)
-
 ***
 
 ## **7. References**
