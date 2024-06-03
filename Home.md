@@ -109,12 +109,10 @@ Sample in vivo axial brain slices from a healthy female volunteer acquired on a 
 
 ## **6. Input data**
 
-EPI: [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957956/blip_down.nii.gz) [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957958/blip_up.nii.gz)
+EPI: [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957956/blip_down.nii.gz) and [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-blip-down-and-blip-up-data/files/13957958/blip_up.nii.gz)
 
 
-SMS-InI: [blip_down.nii.gz](https://github.com/user-attachments/files/15535750/blip_down.nii.gz)
-
-SMS-InI: [blip_up.nii.gz](https://github.com/user-attachments/files/15535759/blip_up.nii.gz)
+SMS-InI: [blip_down.nii.gz](https://github.com/user-attachments/files/15535750/blip_down.nii.gz) and [blip_up.nii.gz](https://github.com/user-attachments/files/15535759/blip_up.nii.gz)
 
 ***
 
