@@ -1,4 +1,4 @@
-# **EPI distortion correction using the blip down and up data**
+# **EPI/SMS-InI distortion correction using the blip down and up data**
 
 ## **1. Introduction**
 The aim of this page is to demonstrate how to use blip down and blip up image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
