@@ -92,7 +92,7 @@ NOTE: The typical use of topup is to use a pair, or a smallish number of pairs t
 
 ***
 ## **5. In vivo examples**
-The presented data were acquired using the EPI and SMS-InI pulse sequences. The parameters for EPI acquisition were: spatial resolution = 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing = 0.51ms. SMS-InI data were collected with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 42 * 42, rBW = 3970 Hz/Px, and echo spacing of 0.51ms with both blip down and blip up phase encoding directions
+The presented data were acquired using the EPI and SMS-InI pulse sequences. The parameters for EPI acquisition were: spatial resolution = 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing = 0.51ms. SMS-InI data were collected with the spatial resolution of 5 * 5 * 4 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 42 * 42, rBW = 3970 Hz/Px, and echo spacing of 0.51ms. Acquisitions were repeated for both blip down and blip up phase encoding directions
 
 The employed configuration and acquisition parameters files were the same as those shown in 2.1 and 2.2. The acquired data can be found at the bottom of this page in 6.
 
